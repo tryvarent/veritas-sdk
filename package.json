@@ -1,0 +1,16 @@
+{
+  "name": "@tryvarent/veritas-sdk",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Read-only Robinhood transaction evidence SDK for Node and browsers.",
+  "type": "module",
+  "exports": { ".": { "types": "./dist/evidence.d.ts", "import": "./dist/evidence.js" } },
+  "files": ["dist", "README.md"],
+  "engines": { "node": ">=22.18.0" },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "node --experimental-strip-types --test tests/*.test.ts",
+    "verify": "node examples/verify.mjs"
+  },
+  "devDependencies": { "typescript": "^5.9.0" }
+}

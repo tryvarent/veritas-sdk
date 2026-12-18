@@ -1,0 +1,57 @@
+{
+  "transaction_hash": "0x5ecd1bf04295e885f9b18b8dbaf8050dfc7cad6a81f62d5a56d1b4cf6759dfa4",
+  "chain": "robinhood",
+  "chain_id": 4663,
+  "verdict": "provider_agreement",
+  "observations": [
+    {
+      "provider": "robinhood",
+      "state": "observed",
+      "evidence": {
+        "chain_id": 4663,
+        "transaction_hash": "0x5ecd1bf04295e885f9b18b8dbaf8050dfc7cad6a81f62d5a56d1b4cf6759dfa4",
+        "block_number": 140679486,
+        "block_hash": "0xec80fcb31f6120ed0da320bc3a9f146366986b12ed71f467409ce083d16e8072",
+        "status": "success",
+        "gas_used": 21000,
+        "from": "0x10a37436b0bc53525f5cc852858f9ad6d97b7620",
+        "to": "0xf27582993a746a2c501318dfb9f234a738cd22cb",
+        "transaction_value_wei": "49322582864000"
+      }
+    },
+    {
+      "provider": "publicnode",
+      "state": "observed",
+      "evidence": {
+        "chain_id": 4663,
+        "transaction_hash": "0x5ecd1bf04295e885f9b18b8dbaf8050dfc7cad6a81f62d5a56d1b4cf6759dfa4",
+        "block_number": 140679486,
+        "block_hash": "0xec80fcb31f6120ed0da320bc3a9f146366986b12ed71f467409ce083d16e8072",
+        "status": "success",
+        "gas_used": 21000,
+        "from": "0x10a37436b0bc53525f5cc852858f9ad6d97b7620",
+        "to": "0xf27582993a746a2c501318dfb9f234a738cd22cb",
+        "transaction_value_wei": "49322582864000"
+      }
+    }
+  ],
+  "limitations": [
+    "RPC agreement is corroboration, not cryptographic proof.",
+    "A failed receipt does not reveal the failure cause.",
+    "A successful source transaction does not establish bridge delivery.",
+    "Finality is not evaluated in this prototype.",
+    "Transaction value is the requested native-asset value, not proof of token delivery.",
+    "RPC providers may share underlying infrastructure."
+  ],
+  "summary": {
+    "verdict": "provider_agreement",
+    "observed_receipts": 2,
+    "total_providers": 2,
+    "receipt_status": "success",
+    "transaction_value_wei": "49322582864000",
+    "block_number": 140679486,
+    "finality": "not_evaluated"
+  },
+  "display_report": "Receipt status: success | Native transaction value: 49322582864000 wei | Provider verdict: provider_agreement | Receipts observed: 2/2 | Finality: not evaluated.",
+  "report_sha256": "3ace91fa9adb6fcd9358133ce18f16f0a3e97103761d8fe83db1ba827f93d9b9"
+}
